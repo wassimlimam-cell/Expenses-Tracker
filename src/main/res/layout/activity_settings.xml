@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F6F7F9" android:orientation="vertical">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Réglages"
+                android:textColor="#14181F" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Budget mensuel" android:textStyle="bold"/>
+            <EditText android:id="@+id/etBudget" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="numberDecimal"
+                android:background="@drawable/bg_card_white" android:paddingHorizontal="14dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Devise" android:textStyle="bold"/>
+            <EditText android:id="@+id/etCurrency" android:layout_width="match_parent" android:layout_height="52dp" android:inputType="text"
+                android:background="@drawable/bg_card_white" android:paddingHorizontal="14dp"/>
+            <Button android:id="@+id/btnSavePrefs" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp" android:text="Enregistrer les préférences"/>
+            <Button android:id="@+id/btnExport" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:text="Exporter en JSON"/>
+            <Button android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="8dp" android:text="Réinitialiser les données"/>
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/bottom_nav"/>
+</LinearLayout>

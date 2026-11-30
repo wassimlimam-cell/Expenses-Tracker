@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F6F7F9" android:orientation="vertical">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20dp"
+        android:text="Dépenses" android:textColor="#14181F" android:textSize="22sp" android:textStyle="bold"/>
+    <Spinner android:id="@+id/spFilter" android:layout_width="match_parent" android:layout_height="48dp"
+        android:layout_marginHorizontal="20dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_card_white"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <TextView android:id="@+id/tvListTotal" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="16dp" android:textColor="#2457D6" android:textSize="16sp" android:textStyle="bold" android:gravity="end"/>
+    <include layout="@layout/bottom_nav"/>
+</LinearLayout>
